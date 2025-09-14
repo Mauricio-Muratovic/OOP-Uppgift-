@@ -1,0 +1,15 @@
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.csproj.AssemblyReference.cache
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.AssemblyInfoInputs.cache
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.AssemblyInfo.cs
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.csproj.CoreCompileInputs.cache
+/Users/mauriciomauratovic/Documents/OOPDemo/bin/Debug/net6.0/OOPDemo
+/Users/mauriciomauratovic/Documents/OOPDemo/bin/Debug/net6.0/OOPDemo.deps.json
+/Users/mauriciomauratovic/Documents/OOPDemo/bin/Debug/net6.0/OOPDemo.runtimeconfig.json
+/Users/mauriciomauratovic/Documents/OOPDemo/bin/Debug/net6.0/OOPDemo.dll
+/Users/mauriciomauratovic/Documents/OOPDemo/bin/Debug/net6.0/OOPDemo.pdb
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.dll
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/refint/OOPDemo.dll
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.pdb
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/OOPDemo.genruntimeconfig.cache
+/Users/mauriciomauratovic/Documents/OOPDemo/obj/Debug/net6.0/ref/OOPDemo.dll
